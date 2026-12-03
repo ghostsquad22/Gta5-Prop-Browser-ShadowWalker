@@ -4,6 +4,12 @@
 
 No 3D library to install, no picture pack to download, nothing to build: you install one small zip and you are ready.
 
+## Video: how to install and use it
+
+https://github.com/user-attachments/assets/4146b4fe-d4bc-4f9d-9a90-5fc0fd63eae3
+
+*The video was recorded with version 0.6.1. The steps are exactly the same with the current version.*
+
 ## What it does
 
 - **About 82,000 GTA V objects** (props, interior pieces, map pieces) shown as thumbnails in the Asset Browser, sorted by category.
