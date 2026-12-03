@@ -35,14 +35,14 @@ https://github.com/user-attachments/assets/4146b4fe-d4bc-4f9d-9a90-5fc0fd63eae3
 | | |
 |---|---|
 | System | Windows 64-bit |
-| Blender | 4.4.0 or newer. **Tested with Blender 4.4.0 and Blender 5.1.0** (the same zip works for both) |
+| Blender | 4.4.0 or newer. **Tested with Blender 4.4.0, 5.1.0 and 5.2.3** (the same zip works for all of them) |
 | Game | GTA V Legacy (the edition FiveM uses), your own legally owned copy |
-| CodeWalker | CodeWalker 30 (tested with dev47) |
+| CodeWalker | CodeWalker 30 (tested with dev46, dev47 and dev48) |
 | Internet | Needed for the pictures |
 
 ## Download
 
-Get **`gta_prop_browser-0.6.2.zip`** from the [Releases page](https://github.com/ghostsquad22/Gta5-Prop-Browser-ShadowWalker/releases/latest). Do not unzip it.
+Get **`gta_prop_browser-0.6.3.zip`** from the [Releases page](https://github.com/ghostsquad22/Gta5-Prop-Browser-ShadowWalker/releases/latest). Do not unzip it.
 
 ## Install
 
@@ -59,7 +59,7 @@ The first time it is enabled, the add-on ticks Blender's **Allow Online Access**
 ## Good to know
 
 - Windows only.
-- Tested only with Blender 4.4.0 and 5.1.0, and with CodeWalker dev47. Other versions are expected to work but have not been tried.
+- Tested only with Blender 4.4.0, 5.1.0 and 5.2.3, and with CodeWalker dev46, dev47 and dev48. Other versions are expected to work but have not been tried.
 - This package contains **no file of the game and no file of CodeWalker**. You need your own copies of both.
 
 ## License
